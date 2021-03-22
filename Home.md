@@ -12,3 +12,6 @@ Welcome to the arike wiki!
 2. For edit and new use the above partial. (Example: you can checkout patients_controller.rb and views/patients)
 3. Run rails db:seed for creating sample data in database.
 4. You can even create your own mock data in seed.rb file which can be used by others
+
+**Testing**
+Follow up on [this page](https://github.com/coronasafe/arike/wiki/Writing-Tests). 
