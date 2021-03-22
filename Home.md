@@ -15,5 +15,6 @@ Welcome to the arike wiki!
 
 ***
 
-**Testing**
+**Testing:**
+
 Follow up on [this page](https://github.com/coronasafe/arike/wiki/Writing-Tests). 
