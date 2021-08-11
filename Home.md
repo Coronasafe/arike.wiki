@@ -18,17 +18,3 @@ Welcome to the arike wiki!
 
 ***
 
-**Database seeding:**
-
-Follow up on [this page](https://github.com/coronasafe/arike/wiki/Maintaining-Seed-Data). 
-
-***
-
-**Testing:**
-
-Follow up on [this page](https://github.com/coronasafe/arike/wiki/Writing-Tests).
-
-***
-
-**Useful Links:**
-Follow up on [this page](https://github.com/coronasafe/arike/wiki/Useful-Links).
