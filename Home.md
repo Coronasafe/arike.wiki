@@ -8,8 +8,3 @@ Welcome to the arike wiki!
 
 ***
 
-**Technical:**
-
-
-***
-
