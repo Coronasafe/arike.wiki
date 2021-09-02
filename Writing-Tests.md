@@ -7,4 +7,4 @@ We have used [`rspec-rails`](https://github.com/rspec/rspec-rails), [`factory_bo
 For running integration tests use these commands:
 1. sudo service postgresql start
 2. rails db:reset RAILS_ENV=test
-3. bundle exec rspec <file path>
+3. bundle exec rspec _file path_
